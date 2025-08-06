@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Launch Main with SQLite",
+      "request": "launch",
+      "mainClass": "Controller.Main",
+      "projectName": "CSSECDV MP",
+      "cwd": "${workspaceFolder}",
+      "classPaths": [
+        "${workspaceFolder}/bin",
+        "${workspaceFolder}/sqlite-jdbc-3.23.1.jar"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+    "java.debug.settings.onBuildFailureProceed": true,
+    "java.project.sourcePaths": ["src"],
+    "files.exclude": {
+        "**/*.class": true,
+        "**/build/": true,
+        "**/target/": true,
+       "**/.gradle/": true,
+        "**/bin/": true,
+       "**/.classpath": true,
+      "**/.project": true,
+        "**/.settings/": true,
+       "**/nbproject/private/": true
+    },
+    "explorer.excludeGitIgnore": true
+}
